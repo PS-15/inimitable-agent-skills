@@ -1,0 +1,8 @@
+name: service_pricing_quotes
+title: "Service Pricing and Quotes"
+description: "Price service packages from real running costs, write the scenario-wise client pitch, and build a self-serve quote tool the user can share in one tap."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

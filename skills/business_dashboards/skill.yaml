@@ -1,0 +1,8 @@
+name: business_dashboards
+title: "Business Dashboards"
+description: "Build a glanceable business dashboard, personal vision board or one-screen planner with numbers first, detail on tap, honest source-checked content and motion that shows state."
+category: "Business"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

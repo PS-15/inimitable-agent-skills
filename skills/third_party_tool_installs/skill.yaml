@@ -1,0 +1,8 @@
+name: "third_party_tool_installs"
+title: "Third-Party Tools and Free Resources"
+description: "Install tools and claim free credits and resources from reels, lists and setup documents by triaging feasibility, licence and cost, getting approval before running third-party code or starting signups, and verifying each install or account actually works."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

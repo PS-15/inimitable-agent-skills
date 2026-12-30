@@ -1,0 +1,8 @@
+name: business_landing_pages
+title: "Business Landing Pages"
+description: "Build a business or demo landing page grounded in the user's own design references, with the offer and services clear in the first screen."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

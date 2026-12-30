@@ -1,0 +1,8 @@
+name: prospect_outreach_batches
+title: "Prospect Outreach Batches"
+description: "Research and verify a batch of business prospects under the locked daily targeting rule, draft hook-first outreach for approval, and route channel-excluded segments to their record or approved email batch."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

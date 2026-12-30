@@ -1,0 +1,8 @@
+name: enterprise_problem_discovery
+title: "Enterprise Problem Discovery"
+description: "Find one enterprise or mid-market niche worth consulting or building for by diagnosing stated wants against actual problems, blind spots, competition and a cheap validation test before any product is built."
+category: "Business"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

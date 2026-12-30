@@ -1,0 +1,8 @@
+name: external_ai_collaboration
+title: "External AI Collaboration"
+description: "Coordinate external AI services as strategy colleagues by sending grounded briefs, tracking replies, and turning their advice into numbered decisions the user approves before anything is adopted."
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
